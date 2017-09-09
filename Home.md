@@ -4,6 +4,15 @@
 ![](http://imgur.com/B9uIsEQ.png)
 
                                [ALPHA] 1.2.2
+<!DOCTYPE html>
+<html>
+<body>
+<a href="https://discordapp.com/invite/52YZMPt">
+  <img src="http://i.imgur.com/JPgidRz.png" alt="HTML tutorial" style="width:42px;height:42px;border:0;">
+</a>
+</body>
+</html>
+
 ## Features
 ### Server
 * Deploy the server through an easy installation process
