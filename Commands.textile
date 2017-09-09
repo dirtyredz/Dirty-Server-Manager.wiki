@@ -1,4 +1,5 @@
 Server management from linux command line
+
 ./manager start
 ./manager stop
 ./manager restart
