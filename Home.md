@@ -3,7 +3,7 @@
 
 ![](http://imgur.com/B9uIsEQ.png)
 
-                               [ALPHA] 1.2.2
+                                 [ALPHA] 1.2.2
 <!DOCTYPE html>
 <html>
 <body>
