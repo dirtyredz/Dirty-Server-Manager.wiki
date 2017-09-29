@@ -1,6 +1,6 @@
 Server management from linux command line
 
-Do not execute these commands with sudo in front or as root unless you installed the DSM manager & server with them.
+Do not execute these commands with sudo in front or as root unless you installed the DSM manager & server as them.
 
 ./manager start
 ./manager stop
